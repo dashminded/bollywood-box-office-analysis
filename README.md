@@ -66,7 +66,7 @@ Successful = hitFlop >= 6
 ### Finding 1 — Sequels Outperform Originals by 5x
 | Film Type | Total Films | Successful | Success Rate |
 |---|---|---|---|
-| Original | 1,237 | 99 | **8.0%** |
+| Original | 1,237 | 99 | **9.1%** |
 | Sequel | 43 | 18 | **41.9%** |
 
 > **Why the gap exists:** Bollywood only greenlights sequels for proven hits — creating a selection bias. Sequels don't succeed because they're better; they're made *because* their originals already succeeded. This is survivorship bias in action.
