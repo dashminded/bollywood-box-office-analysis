@@ -409,15 +409,3 @@ ORDER BY blockbuster_rate_pct DESC
 LIMIT 10;
 
 
-
-
--- ============================================================
--- END OF CASE STUDY
---
--- Next steps:
--- 1. Run Section 2 first — fix any NULL/import issues before analysis
--- 2. Run Q1 through Q11 one by one
--- 3. Screenshot each result table
--- 4. Write 1-line business insight per screenshot in README
--- 5. Push to GitHub with clean folder structure
--- ============================================================
